@@ -19,6 +19,7 @@ function App() {
         </div>
       </nav>
 
+     
       {/* HERO SECTION */}
       <section className="hero" id="home">
         <motion.div
@@ -44,7 +45,7 @@ function App() {
           </h2>
 
           <p className="hero-description">
-            I am a B.Tech Information Technology student
+            B.Tech Information Technology student
             passionate about data analytics, Python, SQL,
             and database management. I enjoy exploring data,
             discovering meaningful insights, and building
@@ -58,31 +59,23 @@ function App() {
             <p>Graduation: 2028</p>
           </div>
 
+          {/* HERO BUTTONS */}
           <div className="hero-buttons">
-            <a href="#projects" className="primary-btn">
+            <a href="#projects" className="hero-btn">
               Explore My Work ↓
             </a>
 
-            <a href="#contact" className="secondary-btn">
-              Contact Me
-            </a>
-          </div>
-
-          <div className="social-links">
             <a
               href="https://github.com/krishnakumar2006"
               target="_blank"
               rel="noreferrer"
+              className="hero-btn"
             >
               GitHub ↗
             </a>
 
-            <a
-              href="https://www.linkedin.com/in/krishna-kumar-3a87b3324"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn ↗
+            <a href="#contact" className="hero-btn">
+              Contact Me
             </a>
           </div>
         </motion.div>
